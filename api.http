@@ -1,0 +1,34 @@
+### recuprear todas las peliculas
+GET http://localhost:3000/movies
+
+### recuperar una pelicula por id
+GET http://localhost:3000/movies/dcdd0fad-a94c-4810-8acc-5f108d3b18c3
+
+### recuperar peliculas por genero
+GET http://localhost:3000/movies?genre=action
+
+### crear una pelicula
+POST http://localhost:3000/movies
+Content-Type: application/json
+
+{
+  "title": "Alien - El ocatavo pasajero",
+  "year": 1979,
+  "genre": ["Horror", "Science Fiction"],
+  "director": "Ridley Scott",
+  "actors": ["Sigourney Weaver", "Tom Skerritt", "Veronica Cartwright", "Harry Dean Stanton"],
+  "plot": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+  "posterUrl": "https://image.tmdb.org/t/p/original/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
+  "rating": 8.165,
+  "runtime": 117
+}
+
+### actualizar la película
+
+PATCH http://localhost:3000/movies/dcdd0fad-a94c-4810-8acc-5f108d3b18c3
+Content-Type:  application/json
+
+{
+  "year": 1979
+}
